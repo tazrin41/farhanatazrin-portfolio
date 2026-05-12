@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Farhana Tazrin | Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+      color: #111827;
+      overflow-x: hidden;
+    }
+
+    nav {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .nav-link {
+      position: relative;
+      color: #374151;
+      transition: 0.3s;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .nav-link:hover {
+      color: #2563eb;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0%;
+      height: 2px;
+      background: #2563eb;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .section-title {
+      font-size: 30px;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 50px;
+      color: #111827;
+    }
+
+    /* =========================
+   SECTION COMMON STYLES
+========================= */
+
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto 50px auto;
+}
+
+.section-num {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2563eb;
+  min-width: 40px;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* =========================
+   PUBLICATIONS SECTION
+========================= */
+
+#publications {
+  background: #f9fafb;
+  padding: 100px 20px;
+}
+
+.pub-list {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.pub-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 25px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.pub-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.pub-index {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2563eb;
+  min-width: 40px;
+}
+
+.pub-status {
+  display: inline-block;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.status-review {
+  background: #fff7ed;
+  color: #c2410c;
+  border: 1px solid #fdba74;
+}
+
+.status-published {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #6ee7b7;
+}
+
+.pub-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.pub-meta {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.pub-venue {
+  font-style: italic;
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+#projects {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+.projects-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 20px;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tech-tag {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+}
+
+.project-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.project-desc {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* =========================
+   SKILLS SECTION (WHITE THEME)
+========================= */
+
+#skills {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+/* Container */
+#skills .inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Header */
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.section-num {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2563eb;
+  min-width: 40px;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 5px;
+}
+
+/* =========================
+   GRID LAYOUT
+========================= */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* =========================
+   SKILL GROUP CARD
+========================= */
+
+.skill-group {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 20px;
+  transition: 0.3s ease;
+}
+
+.skill-group:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Group title */
+.skill-group-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 12px;
+  border-left: 3px solid #2563eb;
+  padding-left: 10px;
+}
+
+/* =========================
+   SKILL ITEMS
+========================= */
+
+.skill-item {
+  font-size: 13px;
+  color: #374151;
+  padding: 6px 0;
+  border-bottom: 1px dashed #e5e7eb;
+}
+
+.skill-item:last-child {
+  border-bottom: none;
+}
+
+/* Hover effect */
+.skill-item:hover {
+  color: #2563eb;
+  padding-left: 5px;
+  transition: 0.2s ease;
+}
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 20px;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .primary-btn {
+      background: #111827;
+      color: white;
+      transition: 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .primary-btn:hover {
+      background: #1f2937;
+    }
+
+    .secondary-btn {
+      border: 1px solid #111827;
+      color: #111827;
+      transition: 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .secondary-btn:hover {
+      background: #111827;
+      color: white;
+    }
+
+    .social-link {
+      width: 48px;
+      height: 48px;
+      border: 1px solid #d1d5db;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.3s ease;
+      text-decoration: none;
+      background: white;
+      color: #111827;
+      font-size: 18px;
+    }
+
+    .social-link:hover {
+      background: #111827;
+      color: white;
+      transform: translateY(-4px);
+    }
+
+    .profile-image {
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .pub-title a,
+.pub-meta a {
+  text-decoration: none;
+  color: #2563eb;
+  transition: 0.3s ease;
+}
+
+.pub-title a:hover,
+.pub-meta a:hover {
+  text-decoration: underline;
+}
+
+    input,
+    textarea {
+      border: 1px solid #d1d5db;
+      outline: none;
+      transition: 0.3s;
+      font-size: 14px;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #2563eb;
+    }
+
+    .footer-link {
+      display: block;
+      margin-bottom: 10px;
+      color: #d1d5db;
+      text-decoration: none;
+      transition: 0.3s;
+      font-size: 14px;
+    }
+
+    .footer-link:hover {
+      color: white;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav class="fixed top-0 left-0 w-full z-50">
+
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+      <h1 class="text-xl md:flex font-semibold text-gray-900">
+        Hi, I am Farhana
+      </h1>
+
+      <div class="hidden md:flex gap-8">
+
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#home" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#publications" class="nav-link">Publications</a>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section id="home"
+    class="min-h-screen flex items-center justify-center px-6 pt-24">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+
+      <!-- LEFT SIDE ABOUT -->
+
+      <div>
+
+        <p class="text-sm text-gray-500 mb-3 uppercase tracking-[3px]">
+          About Me
+        </p>
+
+        <h1 class="text-3xl md:text-5xl font-bold leading-tight text-gray-900">
+
+          Farhana Tazrin
+
+        </h1>
+
+        <h2 class="text-lg md:text-xl text-gray-600 mt-4 font-medium">
+
+          AI Engineer & Research Enthusiast
+
+        </h2>
+
+        <p class="mt-6 text-gray-600 leading-7 text-sm md:text-base max-w-2xl">
+
+          I am a fresh graduate in Computer Science and Engineeringt from Khulna University of Engineering & Technology (KUET), Bangladesh, with a strong research interest in Intelligent System, Cyber-Security, Computer Vision and  Medical Image Analysis; particularly its application in real-world problem solving. <br>
+
+During my undergrad, I have worked on some projects in collaboration with some professors of my varsity which helped me broaden my expertise in medical image segmentation, explainable AI (XAI), federated learning, and computer vision. I have also built few custom lightweight models with CNN architectures, Kolgomorov-Arnold Network based hybrid models with XAI for mobile deployment and web application.
+
+<br>I am currently residing in Canada; I am eager to contribute to research field and continue pursuing my academic journey towards an MSc or PhD in computer vision and image processing analysis.
+
+Outside of research, I want to explore new problems and apply my knowledge and research outcomes by building intelligent systems so that those real-field problems get solutions. <br>
+I am actively seeking research positions, graduate study opportunities, and Data Science roles in Canada. If you are working on something exciting in AI, ML, Computer Vision and NLP — I would love to connect.
+        
+
+        </p>
+
+        <!-- BUTTONS -->
+
+        <div class="mt-8 flex gap-4 flex-wrap">
+
+          <a href="https://scholar.google.ca/citations?hl=en&user=H9X_sZ0AAAAJ"
+            class="primary-btn px-6 py-3 rounded-xl text-sm">
+
+            View Publications
+
+          </a>
+
+          <a href="F:\My personal webpage\Resume_FarhanaTazrin_CSE.pdf"
+            target="_blank"
+            class="secondary-btn px-6 py-3 rounded-xl text-sm">
+
+            Resume
+
+          </a>
+
+        </div>
+
+
+      <!-- SOCIAL LINKS -->
+
+        <div class="flex gap-5 mt-10 flex-wrap">
+
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/tazrin-proma-90a681315/"
+            target="_blank"
+            class="social-link"
+            title="LinkedIn">
+
+            <i class="fa-brands fa-linkedin-in"></i>
+
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/tazrin41"
+            target="_blank"
+            class="social-link"
+            title="GitHub">
+
+            <i class="fa-brands fa-github"></i>
+
+          </a>
+
+          <!-- ResearchGate -->
+          <a href="https://www.researchgate.net/profile/Farhana-Tazrin"
+            target="_blank"
+            class="social-link"
+            title="ResearchGate">
+
+            <i class="fa-brands fa-researchgate"></i>
+
+          </a>
+
+          <!-- Google Scholar -->
+          <a href="https://scholar.google.ca/citations?hl=en&user=H9X_sZ0AAAAJ"
+            target="_blank"
+            class="social-link"
+            title="Google Scholar">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+          </a>
+
+          <!-- Email -->
+          <a href="mailto:farhanatazrin25@gmail.com"
+            class="social-link"
+            title="Email">
+
+            <i class="fa-solid fa-envelope"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE IMAGE -->
+
+      <div class="flex justify-center md:justify-end">
+
+        <div class="profile-image w-[4500px] h-[550px] md:w-[450px] md:h-[550px]">
+
+          <img src= "images/profile.jpeg">
+            alt="Farhana Tazrin"
+            class="w-full h-full object-cover">
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+
+  <section id="skills" class="py-24 px-6 bg-gray-50">
+
+    <div class="max-w-7xl mx-auto">
+
+      <h2 class="section-title">
+        Skills
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="card p-8">
+
+          <h3 class="text-xl font-semibold mb-5">
+            Programming Languages
+          </h3>
+
+          <p class="text-gray-600 leading-9 text-sm">
+
+            Python<br>
+            C++<br>
+            C<br>
+            Java<br>
+            MATLAB
+
+          </p>
+
+        </div>
+
+        <div class="card p-8">
+
+          <h3 class="text-xl font-semibold mb-5">
+            Data Analysis
+          </h3>
+
+          <p class="text-gray-600 leading-9 text-sm">
+
+            TensorFlow<br>
+            Keras<br>
+            Pytorch<br>
+            Scikit-learn<br>
+            Microsoft Power BI
+
+          </p>
+
+        </div>
+
+        <div class="card p-8">
+
+          <h3 class="text-xl font-semibold mb-5">
+            Tools & Technologies
+          </h3>
+
+          <p class="text-gray-600 leading-9 text-sm">
+
+            GitHub version control<br>
+            VS Code<br>
+            Linux<br>
+            OpenGL<br>
+            Active-HDL
+
+          </p>
+
+        </div>
+
+         <div class="card p-8">
+
+          <h3 class="text-xl font-semibold mb-5">
+            Research Domain
+          </h3>
+
+          <p class="text-gray-600 leading-9 text-sm">
+
+            Signal Processing<br>
+            Computer Vision<br>
+            Machine Learning<br>
+            Federated Learning<br>
+            Medical Image Analysis<br>
+            Rehabilitation Engineering
+
+          </p>
+
+      </div>
+
+      <div class="card p-8">
+
+          <h3 class="text-xl font-semibold mb-5">
+            Backend
+          </h3>
+
+          <p class="text-gray-600 leading-9 text-sm">
+
+            PHP<br>
+            Laravel<br>
+            Android<br>
+            Node.js<br>
+            FastAPI<br>
+            Firebase<br>
+            Vector Database
+
+          </p>
+
+        </div>
+
+        <div class="card p-8">
+
+          <h3 class="text-xl font-semibold mb-5">
+            Frontend Development
+          </h3>
+
+          <p class="text-gray-600 leading-9 text-sm">
+
+            HTML<br>
+            CSS<br>
+            JavaScript<br>
+            React.js
+
+          </p>
+
+        </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PUBLICATIONS -->
+<section id="publications" style="padding: 0;">
+
+  <div>
+    <h2 class="section-title">Publications</h2>
+  </div>
+
+  <div class="pub-list">
+
+    <!-- PAPER 1 -->
+    <div class="pub-item">
+
+      <div class="pub-index">01</div>
+
+      <div>
+
+        <span class="pub-status status-review">
+          Under Review
+        </span>
+
+        <div class="pub-title">
+          LeafLiteNet: A Computationally Frugal Interpretable Neural Architecture Under Controlled and Uncontrolled Environmental Conditions
+        </div>
+
+        <div class="pub-meta">
+
+          M. Haque, <strong>F. Tazrin</strong>, A. Das,
+          M. M. Kabir, and M.F. Mridha
+          <br>
+
+          <span class="pub-venue">
+            Neural Computing and Applications (NCAA), Springer Nature
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PAPER 2 -->
+    <div class="pub-item">
+
+      <div class="pub-index">02</div>
+
+      <div>
+
+        <span class="pub-status status-published">
+          Published
+        </span>
+
+        <div class="pub-title">
+          <a href="https://doi.org/10.1109/DASA68193.2025.11498926"
+             target="_blank">
+
+            PruneFedAD: Federated Learning with Structured Pruning for Low-Resource Alzheimer's Disease Detection
+
+          </a>
+        </div>
+
+        <div class="pub-meta">
+
+          M. Haque, <strong>F. Tazrin</strong>, P. Saha,
+          A. Das, M.F. Mridha, and J Shin
+          <br>
+
+          <span class="pub-venue">
+            2025 International Conference on Decision Aid Sciences and Applications (DASA)
+          </span>
+
+          <br>
+
+          DOI:
+          <a href="https://doi.org/10.1109/DASA68193.2025.11498926"
+             target="_blank">
+
+            10.1109/DASA68193.2025.11498926
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PAPER 3 -->
+    <div class="pub-item">
+
+      <div class="pub-index">03</div>
+
+      <div>
+
+        <span class="pub-status status-published">
+          Published
+        </span>
+
+        <div class="pub-title">
+          <a href="https://doi.org/10.1109/ICCIT68739.2025.11491783"
+             target="_blank">
+
+            XEndoSIS: Explainable Endoscopic Surgical Tool Segmentation via Dual Attention Mechanism
+
+          </a>
+        </div>
+
+        <div class="pub-meta">
+
+          F. Pathan, J. Mohmmad,
+          <strong>F. Tazrin</strong>, A. Das,
+          M.F. Mridha, and J Shin
+          <br>
+
+          <span class="pub-venue">
+            28th International Conference on Computer and Information Technology (ICCIT 2025)
+          </span>
+
+          <br>
+
+          DOI:
+          <a href="https://doi.org/10.1109/ICCIT68739.2025.11491783"
+             target="_blank">
+
+            10.1109/ICCIT68739.2025.11491783
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PAPER 4 -->
+    <div class="pub-item">
+
+      <div class="pub-index">04</div>
+
+      <div>
+
+        <span class="pub-status status-published">
+          Published
+        </span>
+
+        <div class="pub-title">
+          <a href="https://doi.org/10.1109/RAAICON64172.2024.10928503"
+             target="_blank">
+
+            HandEEGnet: A Kolmogorov-Arnold Network for Hand Movements Classification from Motor Imagery EEG
+
+          </a>
+        </div>
+
+        <div class="pub-meta">
+
+          T. Hasan, A. B. M. A. Hossain,
+          S. Biswas, and <strong>F. Tazrin</strong>
+          <br>
+
+          <span class="pub-venue">
+            2024 IEEE 3rd International Conference on Robotics, Automation, AI and IoT (RAAICON), IEEE
+          </span>
+
+          <br>
+
+          DOI:
+          <a href="https://doi.org/10.1109/RAAICON64172.2024.10928503"
+             target="_blank">
+
+            10.1109/RAAICON64172.2024.10928503
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-title">
+    <div>
+      <h2 class="section-title">Academic Projects</h2>
+    </div>
+  </div>
+  <div class="projects-grid">
+ 
+    <div class="project-card">
+      <div class="project-tech">
+        <span class="tech-tag">TensorFlow Lite</span>
+        <span class="tech-tag">TensorRT</span>
+        <span class="tech-tag">Python</span>
+      </div>
+      <div class="project-title">Object Detection with TFLite</div>
+      <div class="project-desc">Custom coin classification system (penny, quarter, dime, nickel) using SSD MobileNetV2 with Feature Pyramid Network, optimized for edge and embedded deployment.</div>
+    </div>
+ 
+    <div class="project-card">
+      <div class="project-tech">
+        <span class="tech-tag">OpenGL</span>
+        <span class="tech-tag">Visual Studio</span>
+        <span class="tech-tag">C++</span>
+      </div>
+      <div class="project-title">Hogwarts School — 3D Scene</div>
+      <div class="project-desc">Complex 3D architectural rendering of Hogwarts School built from primitive geometry (cubes, spheres, pyramids, cylinders) using OpenGL libraries and custom scene composition.</div>
+    </div>
+ 
+    <div class="project-card">
+      <div class="project-tech">
+        <span class="tech-tag">OpenCV</span>
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">PyCharm</span>
+      </div>
+      <div class="project-title">Morse Code Detector & Translator</div>
+      <div class="project-desc">Image preprocessing pipeline using threshold filtering and Canny edge detection to identify Morse code dashes and dots, with dictionary-based real-time translation.</div>
+    </div>
+ 
+    <div class="project-card">
+      <div class="project-tech">
+        <span class="tech-tag">Flask</span>
+        <span class="tech-tag">NLP</span>
+        <span class="tech-tag">SQLite</span>
+        <span class="tech-tag">Python</span>
+      </div>
+      <div class="project-title">MediBot — Healthcare AI Assistant</div>
+      <div class="project-desc">Web-based healthcare application integrating machine learning and NLP for disease-related Q&A. Features a conversational chatbot powered by an NLP question-answering system.</div>
+    </div>
+ 
+    <div class="project-card">
+      <div class="project-tech">
+        <span class="tech-tag">YOLO</span>
+        <span class="tech-tag">OpenCV</span>
+        <span class="tech-tag">RTSP</span>
+      </div>
+      <div class="project-title">Real-time YOLO Detection via RTSP</div>
+      <div class="project-desc">Live object detection system capturing video from IP cameras via RTSP URLs, processing frames in real time with YOLO for multi-object detection across streaming feeds.</div>
+    </div>
+ 
+    <div class="project-card">
+      <div class="project-tech">
+        <span class="tech-tag">CNN</span>
+        <span class="tech-tag">Attention Mechanism</span>
+        <span class="tech-tag">KAN</span>
+      </div>
+      <div class="project-title">Bone Metastasis Segmentation</div>
+      <div class="project-desc">The proposed model, UTriKANet, is an enhanced U-Net
+architecture integrated with a multi-layer Kolmogorov–Arnold Network (KAN) that segments bone metastases from Computed Tomography (CT) scans using the BM-Seg dataset.</div>
+    </div>
+ 
+  </div>
+</section>
+ 
+
+<!-- FOOTER -->
+
+<footer class="bg-[#111827] text-white py-16 px-6">
+
+  <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-20">
+
+    <!-- LEFT -->
+    <div>
+
+      <h2 class="text-2xl font-semibold mb-6">
+        Farhana's Portfolio
+      </h2>
+
+      <p class="text-gray-300 leading-7 text-sm">
+
+        Thank you for visiting my portfolio! I'm passionate about
+        AI, Machine Learning, Computer Vision, and Data Science.
+        Let's connect and collaborate.
+
+        <br><br>
+
+        Keep innovating and pushing boundaries!
+
+      </p>
+
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div>
+
+      <h3 class="text-lg font-semibold mb-6">
+        Quick Links
+      </h3>
+
+      <a href="#home" class="footer-link">Home</a>
+      <a href="#home" class="footer-link">About</a>
+      <a href="#skills" class="footer-link">Skills</a>
+      <a href="#projects" class="footer-link">Projects</a>
+      <a href="#publications" class="footer-link">Publications</a>
+
+    </div>
+
+    <!-- CONTACT INFO -->
+    <div>
+
+      <h3 class="text-lg font-semibold mb-6">
+        Contact Info
+      </h3>
+
+      <p class="text-gray-300 text-sm leading-8">
+
+        <i class="fa-solid fa-phone"></i> +1 (289) 355-8351 <br>
+
+        <i class="fa-solid fa-envelope"></i> farhanatazrin25@gmail.com <br>
+
+        <i class="fa-solid fa-location-dot"></i> Oshawa, ON, Canada
+
+      </p>
+
+      <!-- SOCIAL ICONS (moved here) -->
+      <div class="flex gap-4 mt-6 flex-wrap">
+
+        <a href="https://www.linkedin.com/in/tazrin-proma-90a681315/" target="_blank" class="social-link">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://github.com/tazrin41" target="_blank" class="social-link">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://www.researchgate.net/profile/Farhana-Tazrin" target="_blank" class="social-link">
+          <i class="fa-brands fa-researchgate"></i>
+        </a>
+
+        <a href="https://scholar.google.ca/citations?hl=en&user=H9X_sZ0AAAAJ" target="_blank" class="social-link">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </a>
+
+        <a href="mailto:farhanatazrin25@gmail.com" class="social-link">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- DESIGN SECTION -->
+  <div class="mt-14 border-t border-gray-700 pt-6 text-center">
+
+
+    <p class="text-gray-400 text-sm leading-7">
+
+      Designed and Developed by Farhana Tazrin Proma.
+
+    </p>
+
+  </div>
+
+</footer>
+</body>
+
+</html>
